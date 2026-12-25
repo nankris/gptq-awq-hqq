@@ -1,0 +1,405 @@
+{
+  "n": 15214,
+  "draws": 20000,
+  "seed": 20261025,
+  "datasets": {
+    "mmlu": {
+      "gptq": {
+        "quartiles": [
+          {
+            "dataset": "mmlu",
+            "method": "gptq",
+            "quartile": 1,
+            "n": 3511,
+            "gains": 422,
+            "losses": 439,
+            "churn_pct": 24.52292794075762,
+            "ci_low": 23.128207493804357,
+            "ci_high": 25.973337456099337
+          },
+          {
+            "dataset": "mmlu",
+            "method": "gptq",
+            "quartile": 2,
+            "n": 3511,
+            "gains": 95,
+            "losses": 183,
+            "churn_pct": 7.917972087724295,
+            "ci_low": 7.070113224061257,
+            "ci_high": 8.857815969323559
+          },
+          {
+            "dataset": "mmlu",
+            "method": "gptq",
+            "quartile": 3,
+            "n": 3510,
+            "gains": 7,
+            "losses": 17,
+            "churn_pct": 0.6837606837606838,
+            "ci_low": 0.4599218050442694,
+            "ci_high": 1.0154281624552037
+          },
+          {
+            "dataset": "mmlu",
+            "method": "gptq",
+            "quartile": 4,
+            "n": 3510,
+            "gains": 0,
+            "losses": 4,
+            "churn_pct": 0.11396011396011396,
+            "ci_low": 0.04432550815889689,
+            "ci_high": 0.29266917300319295
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 10531,
+          "delta_pp": -0.9685689868008737,
+          "ci95": [
+            -1.3009210901148989,
+            -0.6457126578672491
+          ]
+        }
+      },
+      "awq": {
+        "quartiles": [
+          {
+            "dataset": "mmlu",
+            "method": "awq",
+            "quartile": 1,
+            "n": 3511,
+            "gains": 401,
+            "losses": 455,
+            "churn_pct": 24.38051837083452,
+            "ci_low": 22.988748497608675,
+            "ci_high": 25.828288598465534
+          },
+          {
+            "dataset": "mmlu",
+            "method": "awq",
+            "quartile": 2,
+            "n": 3511,
+            "gains": 71,
+            "losses": 127,
+            "churn_pct": 5.639418968954714,
+            "ci_low": 4.923743049691848,
+            "ci_high": 6.45206048242108
+          },
+          {
+            "dataset": "mmlu",
+            "method": "awq",
+            "quartile": 3,
+            "n": 3510,
+            "gains": 3,
+            "losses": 19,
+            "churn_pct": 0.6267806267806267,
+            "ci_low": 0.41428785931486545,
+            "ci_high": 0.9472265795508694
+          },
+          {
+            "dataset": "mmlu",
+            "method": "awq",
+            "quartile": 4,
+            "n": 3510,
+            "gains": 0,
+            "losses": 3,
+            "churn_pct": 0.08547008547008547,
+            "ci_low": 0.029071704095074542,
+            "ci_high": 0.25100521275014614
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 10531,
+          "delta_pp": -0.7121830785300541,
+          "ci95": [
+            -0.987560535561675,
+            -0.4368056214984332
+          ]
+        }
+      },
+      "hqq": {
+        "quartiles": [
+          {
+            "dataset": "mmlu",
+            "method": "hqq",
+            "quartile": 1,
+            "n": 3511,
+            "gains": 402,
+            "losses": 556,
+            "churn_pct": 27.285673597265735,
+            "ci_low": 25.83773092821978,
+            "ci_high": 28.78326638597608
+          },
+          {
+            "dataset": "mmlu",
+            "method": "hqq",
+            "quartile": 2,
+            "n": 3511,
+            "gains": 119,
+            "losses": 274,
+            "churn_pct": 11.193392195955568,
+            "ci_low": 10.19262800447755,
+            "ci_high": 12.278981826985605
+          },
+          {
+            "dataset": "mmlu",
+            "method": "hqq",
+            "quartile": 3,
+            "n": 3510,
+            "gains": 7,
+            "losses": 41,
+            "churn_pct": 1.3675213675213675,
+            "ci_low": 1.0330225498434769,
+            "ci_high": 1.8083537612608565
+          },
+          {
+            "dataset": "mmlu",
+            "method": "hqq",
+            "quartile": 4,
+            "n": 3510,
+            "gains": 0,
+            "losses": 5,
+            "churn_pct": 0.14245014245014245,
+            "ci_low": 0.06086105534328084,
+            "ci_high": 0.3330513901356783
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 10531,
+          "delta_pp": -1.84218022979774,
+          "ci95": [
+            -2.2315069793941698,
+            -1.4433577058209097
+          ]
+        }
+      }
+    },
+    "arc": {
+      "gptq": {
+        "quartiles": [
+          {
+            "dataset": "arc",
+            "method": "gptq",
+            "quartile": 1,
+            "n": 293,
+            "gains": 19,
+            "losses": 38,
+            "churn_pct": 19.453924914675767,
+            "ci_low": 15.328807588387312,
+            "ci_high": 24.369642651299657
+          },
+          {
+            "dataset": "arc",
+            "method": "gptq",
+            "quartile": 2,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          },
+          {
+            "dataset": "arc",
+            "method": "gptq",
+            "quartile": 3,
+            "n": 293,
+            "gains": 1,
+            "losses": 0,
+            "churn_pct": 0.3412969283276451,
+            "ci_low": 0.06027271548775803,
+            "ci_high": 1.9075989032212157
+          },
+          {
+            "dataset": "arc",
+            "method": "gptq",
+            "quartile": 4,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 879,
+          "delta_pp": 0.11376564277588168,
+          "ci95": [
+            0.0,
+            0.3412969283276451
+          ]
+        }
+      },
+      "awq": {
+        "quartiles": [
+          {
+            "dataset": "arc",
+            "method": "awq",
+            "quartile": 1,
+            "n": 293,
+            "gains": 13,
+            "losses": 31,
+            "churn_pct": 15.017064846416382,
+            "ci_low": 11.380733253890275,
+            "ci_high": 19.55883266306966
+          },
+          {
+            "dataset": "arc",
+            "method": "awq",
+            "quartile": 2,
+            "n": 293,
+            "gains": 0,
+            "losses": 1,
+            "churn_pct": 0.3412969283276451,
+            "ci_low": 0.06027271548775803,
+            "ci_high": 1.9075989032212157
+          },
+          {
+            "dataset": "arc",
+            "method": "awq",
+            "quartile": 3,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          },
+          {
+            "dataset": "arc",
+            "method": "awq",
+            "quartile": 4,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 879,
+          "delta_pp": -0.11376564277588168,
+          "ci95": [
+            -0.3412969283276451,
+            0.0
+          ]
+        }
+      },
+      "hqq": {
+        "quartiles": [
+          {
+            "dataset": "arc",
+            "method": "hqq",
+            "quartile": 1,
+            "n": 293,
+            "gains": 17,
+            "losses": 36,
+            "churn_pct": 18.088737201365188,
+            "ci_low": 14.103407334860583,
+            "ci_high": 22.900001574756526
+          },
+          {
+            "dataset": "arc",
+            "method": "hqq",
+            "quartile": 2,
+            "n": 293,
+            "gains": 0,
+            "losses": 2,
+            "churn_pct": 0.6825938566552902,
+            "ci_low": 0.18739188128636328,
+            "ci_high": 2.4542400699400746
+          },
+          {
+            "dataset": "arc",
+            "method": "hqq",
+            "quartile": 3,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          },
+          {
+            "dataset": "arc",
+            "method": "hqq",
+            "quartile": 4,
+            "n": 293,
+            "gains": 0,
+            "losses": 0,
+            "churn_pct": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 1.2941112861915096
+          }
+        ],
+        "concentration_supported": true,
+        "retained": {
+          "n": 879,
+          "delta_pp": -0.22753128555176336,
+          "ci95": [
+            -0.5688282138794084,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "influence": {
+    "gptq": {
+      "min_delta_pp": -1.0453216374269005,
+      "max_delta_pp": -0.7346993798867619,
+      "largest_shift": {
+        "removed_subject": "elementary_mathematics",
+        "method": "gptq",
+        "retained_n": 14836,
+        "delta_pp": -0.7346993798867619,
+        "shift_pp": 0.16578701422392556
+      }
+    },
+    "awq": {
+      "min_delta_pp": -1.154970760233918,
+      "max_delta_pp": -0.7891612542775335,
+      "largest_shift": {
+        "removed_subject": "moral_scenarios",
+        "method": "awq",
+        "retained_n": 14319,
+        "delta_pp": -0.7891612542775335,
+        "shift_pp": 0.1836269670975159
+      }
+    },
+    "hqq": {
+      "min_delta_pp": -2.543859649122807,
+      "max_delta_pp": -1.8087855297157622,
+      "largest_shift": {
+        "removed_subject": "moral_scenarios",
+        "method": "hqq",
+        "retained_n": 14319,
+        "delta_pp": -1.8087855297157622,
+        "shift_pp": 0.6166121303341918
+      }
+    },
+    "hqq-gptq": {
+      "min_delta_pp": -1.6630864111981152,
+      "max_delta_pp": -0.8799497171590195,
+      "largest_shift": {
+        "removed_subject": "moral_scenarios",
+        "method": "hqq-gptq",
+        "retained_n": 14319,
+        "delta_pp": -0.8799497171590195,
+        "shift_pp": 0.6449615487802469
+      }
+    }
+  },
+  "all_datasets_concentration": {
+    "gptq": true,
+    "awq": true,
+    "hqq": true
+  },
+  "hqq_all_deletions_below_minus_one": true
+}

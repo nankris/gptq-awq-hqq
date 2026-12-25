@@ -23,3 +23,10 @@ Index regenerated 21 Oct 2026 22:13 IST. One file per issue.
 | [17-the-throughput-column-is-stack-dependent.md](17-the-throughput-column-is-stack-dependent.md) | quant-noninferiority | The throughput column is stack-dependent | Open, documented |
 | [18-the-headline-picks-the-best-method-by-lb.md](18-the-headline-picks-the-best-method-by-lb.md) | quant-noninferiority | The headline picks the best method by LB | Open, documented |
 | [19-pre-registration-commit-hash-cannot-be-verified.md](19-pre-registration-commit-hash-cannot-be-verified.md) | quant-noninferiority | Pre-registration commit hash cannot be verified | Open, documented |
+
+- [Weighting, churn and memory interpretation](20-weighting-churn-and-memory-interpretation.md): corrected in the revised article; original measurements preserved.
+- [Dependence and score fragility](21-dependence-and-score-fragility.md): sensitivity measured; scorer and quantization-run uncertainty remain open.
+- [Pilot serialization](22-analysis-pilot-serialization.md): fixed; partial pilot retained separately.
+- [Within-dataset ranking and subject deletion](23-within-dataset-and-subject-deletion-checks.md): done; supports pooled findings; first run's serialization crash retained.
+| [24-second-pass-article-mismatches.md](24-second-pass-article-mismatches.md) | verification | Second-pass article mismatches and overreach | Fixed |
+| [25-flip-concentration-is-reproduced-by-random-noise.md](25-flip-concentration-is-reproduced-by-random-noise.md) | noise-null-control | Close-call concentration is reproduced by random score noise | Added to article |

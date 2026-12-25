@@ -1,0 +1,4 @@
+Recipe,Accuracy %,"Original item CI, pp","Subject-cluster CI, pp",One-point margin
+GPTQ,71.89,"-0.90 [-1.35, -0.45]","-0.90 [-1.52, -0.39]",unresolved
+AWQ,71.82,"-0.97 [-1.41, -0.55]","-0.97 [-1.54, -0.46]",unresolved
+HQQ,70.36,"-2.43 [-2.91, -1.93]","-2.43 [-3.78, -1.52]",exceeds

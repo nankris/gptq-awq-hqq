@@ -1,0 +1,363 @@
+{
+  "observed": {
+    "gptq": {
+      "ans_change": 11.062179571447352,
+      "delta_pp": -0.9004863941106875,
+      "flip": 8.051794399894833,
+      "q1_flip": 24.500525762355416,
+      "q4_flip": 0.13147515119642386,
+      "q1_net": -34,
+      "q2_net": -92
+    },
+    "awq": {
+      "ans_change": 10.312869725253055,
+      "delta_pp": -0.9727882213750493,
+      "flip": 7.38793216774024,
+      "q1_flip": 23.974763406940063,
+      "q4_flip": 0.05259006047856955,
+      "q1_net": -64,
+      "q2_net": -66
+    },
+    "hqq": {
+      "ans_change": 13.310109110030236,
+      "delta_pp": -2.425397660049954,
+      "flip": 9.589851452609437,
+      "q1_flip": 26.997896950578337,
+      "q4_flip": 0.13147515119642386,
+      "q1_net": -167,
+      "q2_net": -166
+    }
+  },
+  "reps": 500,
+  "seed": 20261026,
+  "null": {
+    "iid_constant_sd": {
+      "gptq": {
+        "sigma": 1.207990429829806,
+        "stats": {
+          "ans_change": {
+            "observed": 11.062179571447352,
+            "null_mean": 11.137412909162613,
+            "null_lo": 10.733206257394505,
+            "null_hi": 11.522282108584198,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -0.9004863941106875,
+            "null_mean": -1.5777704745629026,
+            "null_lo": -1.90301695806494,
+            "null_hi": -1.2094123833311423,
+            "verdict": "differs from noise null"
+          },
+          "flip": {
+            "observed": 8.051794399894833,
+            "null_mean": 7.825489680557381,
+            "null_lo": 7.453661101616932,
+            "null_hi": 8.173557249901407,
+            "verdict": "consistent with noise null"
+          },
+          "q1_flip": {
+            "observed": 24.500525762355416,
+            "null_mean": 25.10073606729758,
+            "null_lo": 23.776945320715036,
+            "null_hi": 26.209253417455308,
+            "verdict": "consistent with noise null"
+          },
+          "q4_flip": {
+            "observed": 0.13147515119642386,
+            "null_mean": 0.0006836707862214042,
+            "null_lo": 0.0,
+            "null_hi": 0.01380489087562391,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -34,
+            "null_mean": -128.208,
+            "null_lo": -174.0,
+            "null_hi": -78.0,
+            "verdict": "differs from noise null"
+          },
+          "q2_net": {
+            "observed": -92,
+            "null_mean": -105.968,
+            "null_lo": -133.575,
+            "null_hi": -77.47500000000002,
+            "verdict": "consistent with noise null"
+          }
+        }
+      },
+      "awq": {
+        "sigma": 1.120833798777312,
+        "stats": {
+          "ans_change": {
+            "observed": 10.312869725253055,
+            "null_mean": 10.394833705797293,
+            "null_lo": 9.993920073616406,
+            "null_hi": 10.733863546733271,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -0.9727882213750493,
+            "null_mean": -1.3538057052714605,
+            "null_lo": -1.66951492046799,
+            "null_hi": -0.9759103457341923,
+            "verdict": "differs from noise null"
+          },
+          "flip": {
+            "observed": 7.38793216774024,
+            "null_mean": 7.2786380964900745,
+            "null_lo": 6.917805968187196,
+            "null_hi": 7.591691862757986,
+            "verdict": "consistent with noise null"
+          },
+          "q1_flip": {
+            "observed": 23.974763406940063,
+            "null_mean": 24.137329127234487,
+            "null_lo": 22.844374342797057,
+            "null_hi": 25.28916929547844,
+            "verdict": "consistent with noise null"
+          },
+          "q4_flip": {
+            "observed": 0.05259006047856955,
+            "null_mean": 0.00015777018143570864,
+            "null_lo": 0.0,
+            "null_hi": 0.0,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -64,
+            "null_mean": -118.972,
+            "null_lo": -162.525,
+            "null_hi": -70.47500000000002,
+            "verdict": "differs from noise null"
+          },
+          "q2_net": {
+            "observed": -66,
+            "null_mean": -83.98,
+            "null_lo": -111.0,
+            "null_hi": -58.0,
+            "verdict": "consistent with noise null"
+          }
+        }
+      },
+      "hqq": {
+        "sigma": 1.466111473273486,
+        "stats": {
+          "ans_change": {
+            "observed": 13.310109110030236,
+            "null_mean": 13.331799658209544,
+            "null_lo": 12.902589719994742,
+            "null_hi": 13.740797949257264,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -2.425397660049954,
+            "null_mean": -2.3490600762455633,
+            "null_lo": -2.750920205074274,
+            "null_hi": -1.9452477980807155,
+            "verdict": "consistent with noise null"
+          },
+          "flip": {
+            "observed": 9.589851452609437,
+            "null_mean": 9.458222689627974,
+            "null_lo": 9.063691336926514,
+            "null_hi": 9.859340081503879,
+            "verdict": "consistent with noise null"
+          },
+          "q1_flip": {
+            "observed": 26.997896950578337,
+            "null_mean": 27.48286014721346,
+            "null_lo": 26.037723449001053,
+            "null_hi": 28.720425867507885,
+            "verdict": "consistent with noise null"
+          },
+          "q4_flip": {
+            "observed": 0.13147515119642386,
+            "null_mean": 0.01309492505916382,
+            "null_lo": 0.0,
+            "null_hi": 0.05259006047856955,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -167,
+            "null_mean": -153.724,
+            "null_lo": -201.0,
+            "null_hi": -105.0,
+            "verdict": "consistent with noise null"
+          },
+          "q2_net": {
+            "observed": -166,
+            "null_mean": -178.79,
+            "null_lo": -213.05,
+            "null_hi": -143.95000000000005,
+            "verdict": "consistent with noise null"
+          }
+        }
+      }
+    },
+    "sd_proportional_to_item_score_sd": {
+      "gptq": {
+        "sigma": 0.5612288485281169,
+        "stats": {
+          "ans_change": {
+            "observed": 11.062179571447352,
+            "null_mean": 11.092914420928091,
+            "null_lo": 10.66435519915867,
+            "null_hi": 11.50913632180886,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -0.9004863941106875,
+            "null_mean": -2.3097673195740764,
+            "null_lo": -2.7080320757197316,
+            "null_hi": -1.925857762587091,
+            "verdict": "differs from noise null"
+          },
+          "flip": {
+            "observed": 8.051794399894833,
+            "null_mean": 8.289706848954909,
+            "null_lo": 7.8743262784277634,
+            "null_hi": 8.669646378335743,
+            "verdict": "consistent with noise null"
+          },
+          "q1_flip": {
+            "observed": 24.500525762355416,
+            "null_mean": 22.646582544689803,
+            "null_lo": 21.398527865404837,
+            "null_hi": 23.857124079915877,
+            "verdict": "differs from noise null"
+          },
+          "q4_flip": {
+            "observed": 0.13147515119642386,
+            "null_mean": 0.810623192216671,
+            "null_lo": 0.5259006047856954,
+            "null_hi": 1.1043912700499605,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -34,
+            "null_mean": -110.3,
+            "null_lo": -156.575,
+            "null_hi": -62.47500000000002,
+            "verdict": "differs from noise null"
+          },
+          "q2_net": {
+            "observed": -92,
+            "null_mean": -147.906,
+            "null_lo": -181.0,
+            "null_hi": -116.47500000000002,
+            "verdict": "differs from noise null"
+          }
+        }
+      },
+      "awq": {
+        "sigma": 0.529901182744652,
+        "stats": {
+          "ans_change": {
+            "observed": 10.312869725253055,
+            "null_mean": 10.346273169449193,
+            "null_lo": 9.927862495070329,
+            "null_hi": 10.753253582226897,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -0.9727882213750493,
+            "null_mean": -1.957591691862758,
+            "null_lo": -2.339950046010254,
+            "null_hi": -1.6037859865912976,
+            "verdict": "differs from noise null"
+          },
+          "flip": {
+            "observed": 7.38793216774024,
+            "null_mean": 7.682608124096227,
+            "null_lo": 7.311850926777968,
+            "null_hi": 8.064940186670173,
+            "verdict": "consistent with noise null"
+          },
+          "q1_flip": {
+            "observed": 23.974763406940063,
+            "null_mean": 21.960515247108304,
+            "null_lo": 20.715036803364878,
+            "null_hi": 23.199921135646687,
+            "verdict": "differs from noise null"
+          },
+          "q4_flip": {
+            "observed": 0.05259006047856955,
+            "null_mean": 0.5095976860373389,
+            "null_lo": 0.28924533263213253,
+            "null_hi": 0.7362608466999737,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -64,
+            "null_mean": -104.334,
+            "null_lo": -148.0,
+            "null_hi": -58.950000000000045,
+            "verdict": "consistent with noise null"
+          },
+          "q2_net": {
+            "observed": -66,
+            "null_mean": -128.356,
+            "null_lo": -159.525,
+            "null_hi": -97.95000000000005,
+            "verdict": "differs from noise null"
+          }
+        }
+      },
+      "hqq": {
+        "sigma": 0.6452456885017455,
+        "stats": {
+          "ans_change": {
+            "observed": 13.310109110030236,
+            "null_mean": 13.29576705665834,
+            "null_lo": 12.836203496779282,
+            "null_hi": 13.822794794268436,
+            "verdict": "consistent with noise null"
+          },
+          "delta_pp": {
+            "observed": -2.425397660049954,
+            "null_mean": -3.4637702116471667,
+            "null_lo": -3.884579992112528,
+            "null_hi": -3.046371762850007,
+            "verdict": "differs from noise null"
+          },
+          "flip": {
+            "observed": 9.589851452609437,
+            "null_mean": 10.105626396739844,
+            "null_lo": 9.734455107138162,
+            "null_hi": 10.552944656237676,
+            "verdict": "differs from noise null"
+          },
+          "q1_flip": {
+            "observed": 26.997896950578337,
+            "null_mean": 24.327602523659305,
+            "null_lo": 23.11974237644585,
+            "null_hi": 25.51327549947424,
+            "verdict": "differs from noise null"
+          },
+          "q4_flip": {
+            "observed": 0.13147515119642386,
+            "null_mean": 2.0683144885616622,
+            "null_lo": 1.6039968445963713,
+            "null_hi": 2.5506179332106234,
+            "verdict": "differs from noise null"
+          },
+          "q1_net": {
+            "observed": -167,
+            "null_mean": -125.842,
+            "null_lo": -172.0,
+            "null_hi": -77.95000000000005,
+            "verdict": "consistent with noise null"
+          },
+          "q2_net": {
+            "observed": -166,
+            "null_mean": -201.69,
+            "null_lo": -239.575,
+            "null_hi": -168.0,
+            "verdict": "differs from noise null"
+          }
+        }
+      }
+    }
+  }
+}

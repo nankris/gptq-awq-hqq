@@ -1,0 +1,51 @@
+{'elapsed_seconds': 11.406737693003379, 'peak_rss_mib': 84.3828125}
+iid_constant_sd
+  gptq sigma=1.208
+    ans_change obs=   11.06 null=   11.14 [   10.73,   11.52] consistent with noise null
+    delta_pp   obs=   -0.90 null=   -1.58 [   -1.90,   -1.21] differs from noise null
+    flip       obs=    8.05 null=    7.83 [    7.45,    8.17] consistent with noise null
+    q1_flip    obs=   24.50 null=   25.10 [   23.78,   26.21] consistent with noise null
+    q4_flip    obs=    0.13 null=    0.00 [    0.00,    0.01] differs from noise null
+    q1_net     obs=  -34.00 null= -128.21 [ -174.00,  -78.00] differs from noise null
+    q2_net     obs=  -92.00 null= -105.97 [ -133.57,  -77.48] consistent with noise null
+  awq sigma=1.121
+    ans_change obs=   10.31 null=   10.39 [    9.99,   10.73] consistent with noise null
+    delta_pp   obs=   -0.97 null=   -1.35 [   -1.67,   -0.98] differs from noise null
+    flip       obs=    7.39 null=    7.28 [    6.92,    7.59] consistent with noise null
+    q1_flip    obs=   23.97 null=   24.14 [   22.84,   25.29] consistent with noise null
+    q4_flip    obs=    0.05 null=    0.00 [    0.00,    0.00] differs from noise null
+    q1_net     obs=  -64.00 null= -118.97 [ -162.53,  -70.48] differs from noise null
+    q2_net     obs=  -66.00 null=  -83.98 [ -111.00,  -58.00] consistent with noise null
+  hqq sigma=1.466
+    ans_change obs=   13.31 null=   13.33 [   12.90,   13.74] consistent with noise null
+    delta_pp   obs=   -2.43 null=   -2.35 [   -2.75,   -1.95] consistent with noise null
+    flip       obs=    9.59 null=    9.46 [    9.06,    9.86] consistent with noise null
+    q1_flip    obs=   27.00 null=   27.48 [   26.04,   28.72] consistent with noise null
+    q4_flip    obs=    0.13 null=    0.01 [    0.00,    0.05] differs from noise null
+    q1_net     obs= -167.00 null= -153.72 [ -201.00, -105.00] consistent with noise null
+    q2_net     obs= -166.00 null= -178.79 [ -213.05, -143.95] consistent with noise null
+sd_proportional_to_item_score_sd
+  gptq sigma=0.561
+    ans_change obs=   11.06 null=   11.09 [   10.66,   11.51] consistent with noise null
+    delta_pp   obs=   -0.90 null=   -2.31 [   -2.71,   -1.93] differs from noise null
+    flip       obs=    8.05 null=    8.29 [    7.87,    8.67] consistent with noise null
+    q1_flip    obs=   24.50 null=   22.65 [   21.40,   23.86] differs from noise null
+    q4_flip    obs=    0.13 null=    0.81 [    0.53,    1.10] differs from noise null
+    q1_net     obs=  -34.00 null= -110.30 [ -156.57,  -62.48] differs from noise null
+    q2_net     obs=  -92.00 null= -147.91 [ -181.00, -116.48] differs from noise null
+  awq sigma=0.530
+    ans_change obs=   10.31 null=   10.35 [    9.93,   10.75] consistent with noise null
+    delta_pp   obs=   -0.97 null=   -1.96 [   -2.34,   -1.60] differs from noise null
+    flip       obs=    7.39 null=    7.68 [    7.31,    8.06] consistent with noise null
+    q1_flip    obs=   23.97 null=   21.96 [   20.72,   23.20] differs from noise null
+    q4_flip    obs=    0.05 null=    0.51 [    0.29,    0.74] differs from noise null
+    q1_net     obs=  -64.00 null= -104.33 [ -148.00,  -58.95] consistent with noise null
+    q2_net     obs=  -66.00 null= -128.36 [ -159.53,  -97.95] differs from noise null
+  hqq sigma=0.645
+    ans_change obs=   13.31 null=   13.30 [   12.84,   13.82] consistent with noise null
+    delta_pp   obs=   -2.43 null=   -3.46 [   -3.88,   -3.05] differs from noise null
+    flip       obs=    9.59 null=   10.11 [    9.73,   10.55] differs from noise null
+    q1_flip    obs=   27.00 null=   24.33 [   23.12,   25.51] differs from noise null
+    q4_flip    obs=    0.13 null=    2.07 [    1.60,    2.55] differs from noise null
+    q1_net     obs= -167.00 null= -125.84 [ -172.00,  -77.95] consistent with noise null
+    q2_net     obs= -166.00 null= -201.69 [ -239.57, -168.00] differs from noise null

@@ -1,0 +1,5 @@
+Comparison,"Lowest after one deletion, pp","Highest after one deletion, pp",Most influential subject,"Its shift, pp"
+GPTQ,-1.05,-0.73,elementary mathematics,+0.17
+AWQ,-1.15,-0.79,moral scenarios,+0.18
+HQQ,-2.54,-1.81,moral scenarios,+0.62
+HQQ minus GPTQ,-1.66,-0.88,moral scenarios,+0.64

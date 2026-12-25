@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 0.2418812060059281,
+  "peak_rss_mib": 60.89453125,
+  "input_sha256": {
+    "decision-stability/results/items.csv": "641c590a2d06f2f82e280fbfc92e02e7f1f511f4684cc46a2148810a8a34a070",
+    "dataset-controls/analyze.py": "5bed2b73238eb59d0b34ec573a1075fbc809dafe6d7edf4e0969fb4789810764",
+    "PLAN.md": "3b699257fe1093684c7488d4a06c7751e6c2e04a44895d617067887b3a3c3bfa"
+  },
+  "numpy": "2.5.4"
+}

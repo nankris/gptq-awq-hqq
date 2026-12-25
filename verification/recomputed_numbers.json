@@ -1,0 +1,1243 @@
+{
+ "claims": [
+  {
+   "claim": "items total",
+   "post": 15214,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 15214.0,
+   "ok": true
+  },
+  {
+   "claim": "MMLU items",
+   "post": 14042,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 14042.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC items",
+   "post": 1172,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 1172.0,
+   "ok": true
+  },
+  {
+   "claim": "BF16 accuracy %",
+   "post": 72.79,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 72.7882,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ accuracy %",
+   "post": 71.89,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 71.8877,
+   "ok": true
+  },
+  {
+   "claim": "AWQ accuracy %",
+   "post": 71.82,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 71.8154,
+   "ok": true
+  },
+  {
+   "claim": "HQQ accuracy %",
+   "post": 70.36,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 70.3628,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ gained",
+   "post": 544,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 544.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ lost",
+   "post": 681,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 681.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ correctness flips %",
+   "post": 8.05,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 8.0518,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ answer changes %",
+   "post": 11.06,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 11.0622,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ delta pp (original)",
+   "post": -0.9,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -0.9005,
+   "ok": true
+  },
+  {
+   "claim": "AWQ gained",
+   "post": 488,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 488.0,
+   "ok": true
+  },
+  {
+   "claim": "AWQ lost",
+   "post": 636,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 636.0,
+   "ok": true
+  },
+  {
+   "claim": "AWQ correctness flips %",
+   "post": 7.39,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 7.3879,
+   "ok": true
+  },
+  {
+   "claim": "AWQ answer changes %",
+   "post": 10.31,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 10.3129,
+   "ok": true
+  },
+  {
+   "claim": "AWQ delta pp (original)",
+   "post": -0.97,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -0.9728,
+   "ok": true
+  },
+  {
+   "claim": "HQQ gained",
+   "post": 545,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 545.0,
+   "ok": true
+  },
+  {
+   "claim": "HQQ lost",
+   "post": 914,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 914.0,
+   "ok": true
+  },
+  {
+   "claim": "HQQ correctness flips %",
+   "post": 9.59,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 9.5899,
+   "ok": true
+  },
+  {
+   "claim": "HQQ answer changes %",
+   "post": 13.31,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 13.3101,
+   "ok": true
+  },
+  {
+   "claim": "HQQ delta pp (original)",
+   "post": -2.43,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -2.4254,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ net answers lost",
+   "post": 137,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 137.0,
+   "ok": true
+  },
+  {
+   "claim": "MMLU weight in pooled mix %",
+   "post": 92.3,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 92.2966,
+   "ok": true
+  },
+  {
+   "claim": "calibration sequences / tokens (GPTQ)",
+   "post": "128 x 512",
+   "source": "gptq_meta.json",
+   "recomputed": "128 x 512",
+   "ok": true
+  },
+  {
+   "claim": "calibration sequences / tokens (AWQ)",
+   "post": "128 x 512",
+   "source": "awq_meta.json",
+   "recomputed": "128 x 512",
+   "ok": true
+  },
+  {
+   "claim": "GPTQ original CI low",
+   "post": -1.35,
+   "source": "quant-noninferiority/results/summary.json",
+   "recomputed": -1.354,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ original CI high",
+   "post": -0.45,
+   "source": "summary.json",
+   "recomputed": -0.447,
+   "ok": true
+  },
+  {
+   "claim": "AWQ original CI low",
+   "post": -1.41,
+   "source": "quant-noninferiority/results/summary.json",
+   "recomputed": -1.4066,
+   "ok": true
+  },
+  {
+   "claim": "AWQ original CI high",
+   "post": -0.55,
+   "source": "summary.json",
+   "recomputed": -0.5456,
+   "ok": true
+  },
+  {
+   "claim": "HQQ original CI low",
+   "post": -2.91,
+   "source": "quant-noninferiority/results/summary.json",
+   "recomputed": -2.9052,
+   "ok": true
+  },
+  {
+   "claim": "HQQ original CI high",
+   "post": -1.93,
+   "source": "summary.json",
+   "recomputed": -1.9324,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ cluster CI low",
+   "post": -1.52,
+   "source": "decision-stability rerun",
+   "recomputed": -1.5198,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ cluster CI high",
+   "post": -0.39,
+   "source": "decision-stability rerun",
+   "recomputed": -0.3926,
+   "ok": true
+  },
+  {
+   "claim": "AWQ cluster CI low",
+   "post": -1.54,
+   "source": "decision-stability rerun",
+   "recomputed": -1.5436,
+   "ok": true
+  },
+  {
+   "claim": "AWQ cluster CI high",
+   "post": -0.46,
+   "source": "decision-stability rerun",
+   "recomputed": -0.4605,
+   "ok": true
+  },
+  {
+   "claim": "HQQ cluster CI low",
+   "post": -3.78,
+   "source": "decision-stability rerun",
+   "recomputed": -3.7829,
+   "ok": true
+  },
+  {
+   "claim": "HQQ cluster CI high",
+   "post": -1.52,
+   "source": "decision-stability rerun",
+   "recomputed": -1.5156,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-GPTQ delta",
+   "post": -0.07,
+   "source": "rerun",
+   "recomputed": -0.0723,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-GPTQ CI low",
+   "post": -0.69,
+   "source": "rerun",
+   "recomputed": -0.6895,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-GPTQ CI high",
+   "post": 0.53,
+   "source": "rerun",
+   "recomputed": 0.5312,
+   "ok": true
+  },
+  {
+   "claim": "HQQ-GPTQ delta",
+   "post": -1.52,
+   "source": "rerun",
+   "recomputed": -1.5249,
+   "ok": true
+  },
+  {
+   "claim": "HQQ-GPTQ CI low",
+   "post": -2.93,
+   "source": "rerun",
+   "recomputed": -2.9258,
+   "ok": true
+  },
+  {
+   "claim": "HQQ-GPTQ CI high",
+   "post": -0.45,
+   "source": "rerun",
+   "recomputed": -0.4533,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ equal-weight delta",
+   "post": -1.19,
+   "source": "rerun",
+   "recomputed": -1.1916,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ equal-weight CI low",
+   "post": -1.91,
+   "source": "rerun",
+   "recomputed": -1.9066,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ equal-weight CI high",
+   "post": -0.51,
+   "source": "rerun",
+   "recomputed": -0.5094,
+   "ok": true
+  },
+  {
+   "claim": "AWQ equal-weight delta",
+   "post": -1.27,
+   "source": "rerun",
+   "recomputed": -1.2699,
+   "ok": true
+  },
+  {
+   "claim": "AWQ equal-weight CI low",
+   "post": -1.91,
+   "source": "rerun",
+   "recomputed": -1.913,
+   "ok": true
+  },
+  {
+   "claim": "AWQ equal-weight CI high",
+   "post": -0.65,
+   "source": "rerun",
+   "recomputed": -0.6491,
+   "ok": true
+  },
+  {
+   "claim": "HQQ equal-weight delta",
+   "post": -2.14,
+   "source": "rerun",
+   "recomputed": -2.135,
+   "ok": true
+  },
+  {
+   "claim": "HQQ equal-weight CI low",
+   "post": -3.08,
+   "source": "rerun",
+   "recomputed": -3.083,
+   "ok": true
+  },
+  {
+   "claim": "HQQ equal-weight CI high",
+   "post": -1.3,
+   "source": "rerun",
+   "recomputed": -1.298,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ ARC alone delta",
+   "post": -1.54,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -1.5358,
+   "ok": true
+  },
+  {
+   "claim": "AWQ ARC alone delta",
+   "post": -1.62,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -1.6212,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q1 flips %",
+   "post": 24.5,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 24.5005,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q1 CI low",
+   "post": 23.16,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 23.16,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q1 CI high",
+   "post": 25.89,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 25.8925,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q4 flips %",
+   "post": 0.13,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 0.1315,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q4 CI low",
+   "post": 0.06,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 0.0562,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q4 CI high",
+   "post": 0.31,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 0.3074,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q1 gained",
+   "post": 449,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 449.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q1 lost",
+   "post": 483,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 483.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q2 gained",
+   "post": 89,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 89.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ Q2 lost",
+   "post": 181,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 181.0,
+   "ok": true
+  },
+  {
+   "claim": "quarter sizes 3,803-3,804 (Q1 / Q4)",
+   "post": "3,804 / 3,803",
+   "source": "predictions.json (recomputed)",
+   "recomputed": "3,804 / 3,803",
+   "ok": true
+  },
+  {
+   "claim": "share of GPTQ flips in Q1 % (text: \"most\")",
+   "post": 76,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 76.0816,
+   "ok": true
+  },
+  {
+   "claim": "AWQ Q1 flips %",
+   "post": 23.97,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 23.9748,
+   "ok": true
+  },
+  {
+   "claim": "HQQ Q1 flips %",
+   "post": 27.0,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 26.9979,
+   "ok": true
+  },
+  {
+   "claim": "retained n after exclusion",
+   "post": 11410,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 11410.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ retained delta",
+   "post": -0.9,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -0.9027,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ retained CI low",
+   "post": -1.19,
+   "source": "rerun",
+   "recomputed": -1.1919,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ retained CI high",
+   "post": -0.6,
+   "source": "rerun",
+   "recomputed": -0.6047,
+   "ok": true
+  },
+  {
+   "claim": "AWQ retained delta",
+   "post": -0.74,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -0.7362,
+   "ok": true
+  },
+  {
+   "claim": "AWQ retained CI low",
+   "post": -0.99,
+   "source": "rerun",
+   "recomputed": -0.9904,
+   "ok": true
+  },
+  {
+   "claim": "AWQ retained CI high",
+   "post": -0.49,
+   "source": "rerun",
+   "recomputed": -0.4908,
+   "ok": true
+  },
+  {
+   "claim": "HQQ retained delta",
+   "post": -1.77,
+   "source": "predictions.json (recomputed)",
+   "recomputed": -1.7704,
+   "ok": true
+  },
+  {
+   "claim": "HQQ retained CI low",
+   "post": -2.14,
+   "source": "rerun",
+   "recomputed": -2.1385,
+   "ok": true
+  },
+  {
+   "claim": "HQQ retained CI high",
+   "post": -1.42,
+   "source": "rerun",
+   "recomputed": -1.4198,
+   "ok": true
+  },
+  {
+   "claim": "items.csv gap equals raw-score gap (max abs diff)",
+   "post": 0.0,
+   "source": "items.csv vs predictions",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "MMLU quarter size",
+   "post": 3510,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 3510.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC quarter size",
+   "post": 293,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 293.0,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q1 flips %",
+   "post": 24.5,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 24.5229,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q1 CI low",
+   "post": 23.1,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 23.1282,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q1 CI high",
+   "post": 26.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 25.9733,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q4 flips %",
+   "post": 0.11,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.114,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q4 CI low",
+   "post": 0.04,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0443,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ Q4 CI high",
+   "post": 0.29,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.2927,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ retained delta",
+   "post": -0.97,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.9686,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ retained CI low",
+   "post": -1.3,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -1.3009,
+   "ok": true
+  },
+  {
+   "claim": "MMLU GPTQ retained CI high",
+   "post": -0.65,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.6457,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q1 flips %",
+   "post": 24.4,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 24.3805,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q1 CI low",
+   "post": 23.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 22.9887,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q1 CI high",
+   "post": 25.8,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 25.8283,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q4 flips %",
+   "post": 0.09,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0855,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q4 CI low",
+   "post": 0.03,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0291,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ Q4 CI high",
+   "post": 0.25,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.251,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ retained delta",
+   "post": -0.71,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.7122,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ retained CI low",
+   "post": -0.99,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.9876,
+   "ok": true
+  },
+  {
+   "claim": "MMLU AWQ retained CI high",
+   "post": -0.44,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.4368,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q1 flips %",
+   "post": 27.3,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 27.2857,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q1 CI low",
+   "post": 25.8,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 25.8377,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q1 CI high",
+   "post": 28.8,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 28.7833,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q4 flips %",
+   "post": 0.14,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.1425,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q4 CI low",
+   "post": 0.06,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0609,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ Q4 CI high",
+   "post": 0.33,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.3331,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ retained delta",
+   "post": -1.84,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -1.8422,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ retained CI low",
+   "post": -2.23,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -2.2315,
+   "ok": true
+  },
+  {
+   "claim": "MMLU HQQ retained CI high",
+   "post": -1.44,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -1.4434,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q1 flips %",
+   "post": 19.5,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 19.4539,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q1 CI low",
+   "post": 15.3,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 15.3288,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q1 CI high",
+   "post": 24.4,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 24.3696,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q4 flips %",
+   "post": 0.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q4 CI low",
+   "post": 0.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ Q4 CI high",
+   "post": 1.29,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 1.2941,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ retained delta",
+   "post": 0.11,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.1138,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ retained CI low",
+   "post": 0.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC GPTQ retained CI high",
+   "post": 0.34,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.3413,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q1 flips %",
+   "post": 15.0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 15.0171,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q1 CI low",
+   "post": 11.4,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 11.3807,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q1 CI high",
+   "post": 19.6,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 19.5588,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q4 flips %",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q4 CI low",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ Q4 CI high",
+   "post": 1.29,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 1.2941,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ retained delta",
+   "post": -0.11,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.1138,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ retained CI low",
+   "post": -0.34,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.3413,
+   "ok": true
+  },
+  {
+   "claim": "ARC AWQ retained CI high",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q1 flips %",
+   "post": 18.1,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 18.0887,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q1 CI low",
+   "post": 14.1,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 14.1034,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q1 CI high",
+   "post": 22.9,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 22.9,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q4 flips %",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q4 CI low",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ Q4 CI high",
+   "post": 1.29,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 1.2941,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ retained delta",
+   "post": -0.23,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.2275,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ retained CI low",
+   "post": -0.57,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": -0.5688,
+   "ok": true
+  },
+  {
+   "claim": "ARC HQQ retained CI high",
+   "post": 0,
+   "source": "recomputed / dataset-controls rerun",
+   "recomputed": 0.0,
+   "ok": true
+  },
+  {
+   "claim": "ARC retained n",
+   "post": 879,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 879.0,
+   "ok": true
+  },
+  {
+   "claim": "concentration supported in both datasets (all recipes)",
+   "post": "True",
+   "source": "dataset-controls rerun",
+   "recomputed": "True",
+   "ok": true
+  },
+  {
+   "claim": "HQQ deletion range low",
+   "post": -2.54,
+   "source": "rerun",
+   "recomputed": -2.5439,
+   "ok": true
+  },
+  {
+   "claim": "HQQ deletion range high",
+   "post": -1.81,
+   "source": "rerun",
+   "recomputed": -1.8088,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ deletion range low",
+   "post": -1.05,
+   "source": "rerun",
+   "recomputed": -1.0453,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ deletion range high",
+   "post": -0.73,
+   "source": "rerun",
+   "recomputed": -0.7347,
+   "ok": true
+  },
+  {
+   "claim": "HQQ largest shift subject",
+   "post": "moral_scenarios",
+   "source": "rerun",
+   "recomputed": "moral_scenarios",
+   "ok": true
+  },
+  {
+   "claim": "HQQ largest shift pp",
+   "post": 0.62,
+   "source": "rerun",
+   "recomputed": 0.6166,
+   "ok": true
+  },
+  {
+   "claim": "HQQ-GPTQ largest shift pp",
+   "post": 0.64,
+   "source": "rerun",
+   "recomputed": 0.645,
+   "ok": true
+  },
+  {
+   "claim": "HQQ-GPTQ after deletion",
+   "post": -0.88,
+   "source": "rerun",
+   "recomputed": -0.8799,
+   "ok": true
+  },
+  {
+   "claim": "subjects in MMLU",
+   "post": 57,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 57.0,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ uncertified at eps=0.05 %",
+   "post": 2.01,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 2.0113,
+   "ok": true
+  },
+  {
+   "claim": "batch-check items per model",
+   "post": "3 for awq, bf16, gptq, hqq",
+   "source": "*_batch_check.json",
+   "recomputed": "3 for awq, bf16, gptq, hqq",
+   "ok": true
+  },
+  {
+   "claim": "batch-check max option logprob diff",
+   "post": 0.44,
+   "source": "*_batch_check.json",
+   "recomputed": 0.4423,
+   "ok": true
+  },
+  {
+   "claim": "batch-check predictions agree",
+   "post": "True",
+   "source": "*_batch_check.json",
+   "recomputed": "True",
+   "ok": true
+  },
+  {
+   "claim": "bf16 model_bytes GiB (post: 5.7-5.8 for quantized)",
+   "post": 15.26,
+   "source": "summary.json",
+   "recomputed": 15.2565,
+   "ok": true
+  },
+  {
+   "claim": "gptq model_bytes GiB (post: 5.7-5.8 for quantized)",
+   "post": 5.7,
+   "source": "summary.json",
+   "recomputed": 5.6955,
+   "ok": true
+  },
+  {
+   "claim": "awq model_bytes GiB (post: 5.7-5.8 for quantized)",
+   "post": 5.7,
+   "source": "summary.json",
+   "recomputed": 5.6904,
+   "ok": true
+  },
+  {
+   "claim": "hqq model_bytes GiB (post: 5.7-5.8 for quantized)",
+   "post": 5.77,
+   "source": "summary.json",
+   "recomputed": 5.7664,
+   "ok": true
+  },
+  {
+   "claim": "AWQ eval peak GiB",
+   "post": 15.76,
+   "source": "summary.json",
+   "recomputed": 15.7599,
+   "ok": true
+  },
+  {
+   "claim": "HQQ quant seconds",
+   "post": 41,
+   "source": "summary.json",
+   "recomputed": 41.2327,
+   "ok": true
+  },
+  {
+   "claim": "GPTQ quant minutes",
+   "post": 5.33,
+   "source": "summary.json",
+   "recomputed": 5.3295,
+   "ok": true
+  },
+  {
+   "claim": "AWQ quant minutes",
+   "post": 14.16,
+   "source": "summary.json",
+   "recomputed": 14.1581,
+   "ok": true
+  },
+  {
+   "claim": "first test size (items)",
+   "post": 400,
+   "source": "original-run/results/summary.json",
+   "recomputed": 400.0,
+   "ok": true
+  },
+  {
+   "claim": "1,225 answers changed correctness (GPTQ)",
+   "post": 1225,
+   "source": "predictions.json (recomputed)",
+   "recomputed": 1225.0,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-HQQ delta",
+   "post": 1.45,
+   "source": "verification/awq_vs_hqq.json",
+   "recomputed": 1.4526,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-HQQ CI low",
+   "post": 0.65,
+   "source": "awq_vs_hqq.json",
+   "recomputed": 0.6546,
+   "ok": true
+  },
+  {
+   "claim": "AWQ-HQQ CI high",
+   "post": 2.42,
+   "source": "awq_vs_hqq.json",
+   "recomputed": 2.4188,
+   "ok": true
+  },
+  {
+   "claim": "noise null GPTQ lowest-gap flips % (mean)",
+   "post": 25.1,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": 25.1007,
+   "ok": true
+  },
+  {
+   "claim": "noise null GPTQ net change pp (mean)",
+   "post": -1.58,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": -1.5778,
+   "ok": true
+  },
+  {
+   "claim": "noise null AWQ lowest-gap flips % (mean)",
+   "post": 24.1,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": 24.1373,
+   "ok": true
+  },
+  {
+   "claim": "noise null AWQ net change pp (mean)",
+   "post": -1.35,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": -1.3538,
+   "ok": true
+  },
+  {
+   "claim": "noise null HQQ lowest-gap flips % (mean)",
+   "post": 27.5,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": 27.4829,
+   "ok": true
+  },
+  {
+   "claim": "noise null HQQ net change pp (mean)",
+   "post": -2.35,
+   "source": "noise-null-control/results/summary.json",
+   "recomputed": -2.3491,
+   "ok": true
+  },
+  {
+   "claim": "observed GPTQ highest-gap flips %",
+   "post": 0.13,
+   "source": "noise-null summary (observed)",
+   "recomputed": 0.1315,
+   "ok": true
+  },
+  {
+   "claim": "observed AWQ highest-gap flips %",
+   "post": 0.05,
+   "source": "noise-null summary (observed)",
+   "recomputed": 0.0526,
+   "ok": true
+  },
+  {
+   "claim": "observed HQQ highest-gap flips %",
+   "post": 0.13,
+   "source": "noise-null summary (observed)",
+   "recomputed": 0.1315,
+   "ok": true
+  },
+  {
+   "claim": "secondary noise high-gap flips min % (post: 0.5)",
+   "post": 0.5,
+   "source": "noise-null summary",
+   "recomputed": 0.5096,
+   "ok": true
+  },
+  {
+   "claim": "secondary noise high-gap flips max % (post: 2)",
+   "post": 2.0,
+   "source": "noise-null summary",
+   "recomputed": 2.0683,
+   "ok": true
+  },
+  {
+   "claim": "noise lowest-gap within ~1 point of observed (max abs diff pp)",
+   "post": 1.0,
+   "source": "noise-null summary",
+   "recomputed": 0.6002,
+   "ok": true
+  },
+  {
+   "claim": "noise repetitions",
+   "post": 500,
+   "source": "noise-null summary",
+   "recomputed": 500.0,
+   "ok": true
+  }
+ ]
+}
